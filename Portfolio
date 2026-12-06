@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John Dayle Diongzon | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111827;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+h2{
+    color:#60a5fa;
+    margin-bottom:20px;
+}
+
+.card{
+    background:#1f2937;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#2563eb;
+    padding:8px 15px;
+    border-radius:20px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#1f2937;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>John Dayle Diongzon</h1>
+    <p>Customer Service Specialist | Data Analyst | Email Support Expert</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a customer service and operations professional with over
+            10 years of experience in BPO, customer support, data entry,
+            reporting, auditing, and email support. I am known for accuracy,
+            problem-solving, and delivering excellent customer experiences.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Experience</h2>
+
+    <div class="card">
+        <h3>Customer Service Representative - Simplrflex</h3>
+        <p>2024 - Present</p>
+        <p>Email support for multiple clients and customer concerns.</p>
+    </div>
+
+    <div class="card">
+        <h3>Customer Service Representative - Alorica</h3>
+        <p>2020 - 2024</p>
+        <p>Non-voice chat support for a major US telecommunications account.</p>
+    </div>
+
+    <div class="card">
+        <h3>Customer Service Representative - 24-7 Intouch</h3>
+        <p>2019 - 2020</p>
+        <p>Netflix billing and technical support.</p>
+    </div>
+
+    <div class="card">
+        <h3>Resolution Specialist / Internal Auditor - Arvato Bertelsmann</h3>
+        <p>2013 - 2018</p>
+        <p>Handled audits, transaction investigations, and customer resolutions.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Skills</h2>
+
+    <div class="skills">
+        <span class="skill">Customer Service</span>
+        <span class="skill">Email Support</span>
+        <span class="skill">Chat Support</span>
+        <span class="skill">Data Entry</span>
+        <span class="skill">Quality Auditing</span>
+        <span class="skill">Reports Analysis</span>
+        <span class="skill">Excel</span>
+        <span class="skill">Google Sheets</span>
+        <span class="skill">Problem Solving</span>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+
+    <div class="card">
+        <p>Email: john.diongzon@gmail.com</p>
+        <p>LinkedIn: https://www.linkedin.com/in/john-dayle-diongzon-9692491a6/</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 John Dayle Diongzon</p>
+</footer>
+
+</body>
+</html>
